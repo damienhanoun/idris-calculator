@@ -1,0 +1,330 @@
+﻿{
+  "recipes": [
+    {
+      "name": "Exchange for IDRIS-P",
+      "durationMinutes": 0,
+      "inputs": [
+        {
+          "itemName": "Wikelo Favor",
+          "quantity": 50
+        },
+        {
+          "itemName": "Polaris Bit",
+          "quantity": 50
+        },
+        {
+          "itemName": "Carte DCHS-05",
+          "quantity": 50
+        },
+        {
+          "itemName": "Carinite",
+          "quantity": 50
+        },
+        {
+          "itemName": "Valakkar Fang APEX",
+          "quantity": 50
+        },
+        {
+          "itemName": "MG Script",
+          "quantity": 50
+        },
+        {
+          "itemName": "Ace Interceptor Helmet",
+          "quantity": 50
+        },
+        {
+          "itemName": "Irradiated Valakkar Pearl (Grade AAA)",
+          "quantity": 30
+        },
+        {
+          "itemName": "UEE 6th Platoon Medal (Pristine)",
+          "quantity": 30
+        },
+        {
+          "itemName": "Carinite (Pure)",
+          "quantity": 30
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 30
+        },
+        {
+          "itemName": "RCMBNT-PWL-1",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-PWL-2",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-PWL-3",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-RGL-1",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-RGL-2",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-RGL-3",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-XTL-1",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-XTL-2",
+          "quantity": 5
+        },
+        {
+          "itemName": "RCMBNT-XTL-3",
+          "quantity": 5
+        }
+      ],
+      "outputs": [
+        {
+          "itemName": "IDRIS-P",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Athor mission",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "Carinite",
+          "quantity": 12
+        },
+        {
+          "itemName": "Carinite Pure",
+          "quantity": 0.25
+        }
+      ]
+    },
+    {
+      "name": "Exchange mg script for wikelo favor",
+      "durationMinutes": 0,
+      "inputs": [
+        {
+          "itemName": "MG Script",
+          "quantity": 10
+        }
+      ],
+      "outputs": [
+        {
+          "itemName": "Wikelo Favor",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Exchange quantanium for Polaris Bit",
+      "durationMinutes": 0,
+      "inputs": [
+        {
+          "itemName": "Quantanium",
+          "quantity": 24
+        }
+      ],
+      "outputs": [
+        {
+          "itemName": "Polaris Bit",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Minage quantanium",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "Quantanium",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-XTL-1",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-XTL-1",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-XTL-2",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-XTL-2",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-XTL-3",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-XTL-3",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-PWL-1",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-PWL-1",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-PWL-2",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-PWL-2",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-PWL-3",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-PWL-3",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-RGL-1",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-RGL-1",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-RGL-2",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-RGL-2",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Hyperion RCMBNT-RGL-3",
+      "durationMinutes": 60,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "RCMBNT-RGL-3",
+          "quantity": 1
+        },
+        {
+          "itemName": "ASD Secure Drive",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "name": "Zone contesté",
+      "durationMinutes": 45,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "Carte DCHS-05",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Valakkar",
+      "durationMinutes": 120,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "Valakkar Fang APEX",
+          "quantity": 1
+        },
+        {
+          "itemName": "Irradiated Valakkar Pearl (Grade AAA)",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "name": "Mission pilote",
+      "durationMinutes": 120,
+      "inputs": [],
+      "outputs": [
+        {
+          "itemName": "Ace Interceptor Helmet",
+          "quantity": 1
+        },
+        {
+          "itemName": "UEE 6th Platoon Medal (Pristine)",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}
