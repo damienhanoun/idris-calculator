@@ -313,7 +313,7 @@
     },
     {
       "name": "Mission pilote",
-      "durationMinutes": 120,
+      "durationMinutes": [60, 120],
       "inputs": [],
       "outputs": [
         {
